@@ -1,0 +1,35 @@
+{
+  "categories": {
+    "languages": [
+      "Python", "JavaScript", "TypeScript", "Java", "C++", "C#", "Go", "Rust", "Ruby", "PHP",
+      "Swift", "Kotlin", "Scala", "R", "SQL", "HTML", "CSS", "Bash", "Shell", "Dart",
+      "Elixir", "Haskell", "Lua", "Perl", "Assembly"
+    ],
+    "frameworks_libraries": [
+      "React", "Next.js", "Vue.js", "Angular", "Node.js", "Express.js", "FastAPI", "Flask",
+      "Django", "Spring Boot", "ASP.NET", "Tailwind CSS", "Bootstrap", "Redux", "Zustand",
+      "GraphQL", "REST API", "gRPC", "PyTorch", "TensorFlow", "scikit-learn", "spaCy",
+      "Pandas", "NumPy", "OpenCV", "Keras", "Hugging Face", "LangChain", "LlamaIndex"
+    ],
+    "databases": [
+      "PostgreSQL", "MySQL", "MongoDB", "Redis", "SQLite", "DynamoDB", "Cassandra",
+      "Elasticsearch", "Neo4j", "Firebase", "Supabase", "Snowflake", "BigQuery", "MariaDB"
+    ],
+    "cloud_devops": [
+      "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform", "Ansible", "CI/CD",
+      "GitHub Actions", "Jenkins", "Nginx", "Linux", "Serverless", "Lambda", "EC2",
+      "S3", "Cloudflare", "Helm", "Prometheus", "Grafana"
+    ],
+    "concepts_architecture": [
+      "System Design", "Microservices", "Object-Oriented Programming", "Functional Programming",
+      "Data Structures", "Algorithms", "Design Patterns", "Agile", "Scrum", "TDD",
+      "Clean Code", "Distributed Systems", "Message Queues", "Kafka", "RabbitMQ",
+      "WebSockets", "Caching", "Load Balancing", "Database Indexing", "Concurrency"
+    ],
+    "soft_skills": [
+      "Communication", "Leadership", "Problem Solving", "Teamwork", "Time Management",
+      "Adaptability", "Conflict Resolution", "Critical Thinking", "Project Management",
+      "Mentorship", "Cross-functional Collaboration", "Stakeholder Management"
+    ]
+  }
+}

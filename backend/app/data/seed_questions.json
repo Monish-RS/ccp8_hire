@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "topic": "Python",
+    "role": "Backend Engineer",
+    "question_text": "Explain the difference between Python's list comprehension and generator expressions. When would you use one over the other in terms of memory efficiency?",
+    "reference_answer": "List comprehensions create the entire list in memory eagerly using square brackets [], taking O(N) memory. Generator expressions create an iterator lazily using parentheses (), evaluating elements on demand with O(1) memory overhead. You should use generator expressions when dealing with large datasets or streams where storing all items in memory simultaneously is unnecessary or prohibitive.",
+    "difficulty_rating": 1100.0,
+    "required_concepts": ["memory efficiency", "lazy evaluation", "iterator", "eager evaluation", "yield"]
+  },
+  {
+    "id": 2,
+    "topic": "Python",
+    "role": "Backend Engineer",
+    "question_text": "What is Python's Global Interpreter Lock (GIL)? How does it affect multi-threading vs multi-processing?",
+    "reference_answer": "The Global Interpreter Lock (GIL) is a mutex in CPython that prevents multiple native threads from executing Python bytecodes at the same time. This means multi-threaded Python programs are restricted to a single CPU core for CPU-bound tasks. To achieve true parallel execution on multi-core processors for CPU-bound workloads, multiprocessing should be used instead of multithreading.",
+    "difficulty_rating": 1300.0,
+    "required_concepts": ["mutex", "CPython", "CPU-bound", "multiprocessing", "single core", "parallel execution"]
+  },
+  {
+    "id": 3,
+    "topic": "FastAPI",
+    "role": "Backend Engineer",
+    "question_text": "How does FastAPI leverage Python type hints and Pydantic for request validation and serialization?",
+    "reference_answer": "FastAPI uses Python standard type hints alongside Pydantic models to automatically parse, validate, and serialize incoming request bodies, query parameters, and path variables. If data fails validation, FastAPI automatically generates standard HTTP 422 JSON error responses. It also uses type annotations to generate OpenAPI / Swagger documentation automatically.",
+    "difficulty_rating": 1150.0,
+    "required_concepts": ["type hints", "Pydantic", "request validation", "serialization", "OpenAPI", "HTTP 422"]
+  },
+  {
+    "id": 4,
+    "topic": "React",
+    "role": "Frontend Engineer",
+    "question_text": "Explain React's useEffect hook cleanup function. Give a real-world scenario where omitting cleanup causes a bug.",
+    "reference_answer": "The cleanup function in useEffect runs before the component unmounts or before the effect re-runs on dependency changes. Omitting cleanup can cause memory leaks or unexpected behavior, such as active event listeners remaining registered, uncancelled API requests attempting to update unmounted state, or active setInterval timers executing indefinitely.",
+    "difficulty_rating": 1200.0,
+    "required_concepts": ["cleanup function", "unmount", "memory leak", "event listener", "setInterval", "dependency array"]
+  },
+  {
+    "id": 5,
+    "topic": "System Design",
+    "role": "Full Stack Engineer",
+    "question_text": "How would you design a rate limiter for a REST API? Describe key algorithms like Token Bucket or Sliding Window.",
+    "reference_answer": "A rate limiter restricts the number of API requests a user or IP can make in a given timeframe. Popular algorithms include Token Bucket (tokens added at fixed rate, consumed per request, allowing bursts) and Sliding Window Counter (tracks request timestamp counts across overlapping windows to prevent boundary spikes). Redis is typically used for distributed, low-latency counter storage.",
+    "difficulty_rating": 1400.0,
+    "required_concepts": ["Token Bucket", "Sliding Window", "Redis", "bursts", "boundary spikes", "HTTP 429"]
+  },
+  {
+    "id": 6,
+    "topic": "SQL",
+    "role": "Database Administrator",
+    "question_text": "What is database indexing? Explain the trade-off between read query performance and write query overhead.",
+    "reference_answer": "Database indexing creates a secondary data structure (often a B-Tree) that allows the database to find rows rapidly without scanning the entire table (O(log N) lookup instead of O(N)). The trade-off is that every INSERT, UPDATE, or DELETE requires updating both the table and its associated indexes, increasing write latency and storage space.",
+    "difficulty_rating": 1150.0,
+    "required_concepts": ["B-Tree", "table scan", "lookup O(log N)", "write latency", "storage overhead", "indexing"]
+  },
+  {
+    "id": 7,
+    "topic": "Data Structures",
+    "role": "Software Engineer",
+    "question_text": "Compare Hash Tables and Binary Search Trees (BST) in terms of average and worst-case time complexity for search, insert, and delete operations.",
+    "reference_answer": "Hash Tables offer O(1) average time complexity for search, insertion, and deletion, but can degrade to O(N) in the worst case due to hash collisions. Balanced Binary Search Trees (like Red-Black trees) guarantee O(log N) for search, insert, and delete in both average and worst cases while maintaining elements in sorted order.",
+    "difficulty_rating": 1250.0,
+    "required_concepts": ["O(1) average", "hash collisions", "O(log N)", "Red-Black tree", "sorted order", "worst-case O(N)"]
+  },
+  {
+    "id": 8,
+    "topic": "Behavioral",
+    "role": "General",
+    "question_text": "Describe a situation where you had a disagreement with a team member on an architectural decision. How did you resolve it?",
+    "reference_answer": "I would structure my response using the STAR method (Situation, Task, Action, Result). I listened to their perspective, evaluated both technical trade-offs using objective benchmarks and prototypes, discussed scalability and maintenance costs, reached an aligned decision based on data, and documented the Architectural Decision Record (ADR).",
+    "difficulty_rating": 1000.0,
+    "required_concepts": ["STAR method", "trade-offs", "benchmarks", "collaboration", "Architectural Decision Record", "data-driven"]
+  }
+]

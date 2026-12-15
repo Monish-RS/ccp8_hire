@@ -1,0 +1,26 @@
+[
+  {
+    "id": "web-dev",
+    "name": "Web Development",
+    "description": "Frontend, Backend, REST APIs, React, and FastAPI engineering.",
+    "associated_topics": ["React", "FastAPI", "Python", "JavaScript", "HTML", "CSS", "System Design"]
+  },
+  {
+    "id": "data-science",
+    "name": "Data Science & AI",
+    "description": "Machine Learning, PyTorch, SQL analytics, data pipelines, and algorithms.",
+    "associated_topics": ["Python", "SQL", "Machine Learning", "Data Structures", "Pandas"]
+  },
+  {
+    "id": "devops",
+    "name": "DevOps & Cloud",
+    "description": "Docker, Kubernetes, CI/CD pipelines, Linux, and Cloud infrastructure.",
+    "associated_topics": ["Docker", "Kubernetes", "System Design", "Linux", "CI/CD"]
+  },
+  {
+    "id": "competitive-programming",
+    "name": "Competitive Programming & DSA",
+    "description": "Advanced algorithms, data structures, dynamic programming, and complexity analysis.",
+    "associated_topics": ["Data Structures", "Algorithms", "Python", "C++"]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "category": "quantitative",
+    "difficulty": "easy",
+    "question_text": "If a train travels 120 km in 2 hours, what is its average speed in meters per second?",
+    "options": ["15 m/s", "16.67 m/s", "20 m/s", "25 m/s"],
+    "correct_option": 1,
+    "explanation": "Speed in km/h = 120 / 2 = 60 km/h. Convert to m/s by multiplying by (5/18): 60 * 5 / 18 = 16.67 m/s."
+  },
+  {
+    "id": 2,
+    "category": "quantitative",
+    "difficulty": "medium",
+    "question_text": "A project is completed by 6 workers in 10 days. How many days will it take 4 workers to complete the same project at the same rate?",
+    "options": ["12 days", "15 days", "16 days", "18 days"],
+    "correct_option": 1,
+    "explanation": "Total work = 6 workers * 10 days = 60 worker-days. Time for 4 workers = 60 / 4 = 15 days."
+  },
+  {
+    "id": 3,
+    "category": "logical",
+    "difficulty": "medium",
+    "question_text": "Complete the number series: 2, 6, 12, 20, 30, ?",
+    "options": ["36", "40", "42", "48"],
+    "correct_option": 2,
+    "explanation": "The differences between consecutive numbers are +4, +6, +8, +10. The next difference is +12, so 30 + 12 = 42."
+  },
+  {
+    "id": 4,
+    "category": "logical",
+    "difficulty": "hard",
+    "question_text": "If ALL BLOOPS ARE BLEEPS and SOME BLEEPS ARE BLOOPS, which conclusion is logically valid?",
+    "options": ["All Bleeps are Bloops", "Some Bloops are Bleeps", "No Bloops are Bleeps", "None of the above"],
+    "correct_option": 1,
+    "explanation": "Since all Bloops are Bleeps, any non-empty set of Bloops implies Some Bloops are Bleeps."
+  },
+  {
+    "id": 5,
+    "category": "verbal",
+    "difficulty": "easy",
+    "question_text": "Choose the synonym for 'METICULOUS':",
+    "options": ["Careless", "Thorough", "Hastily done", "Aggressive"],
+    "correct_option": 1,
+    "explanation": "Meticulous means taking or showing extreme care about minute details; thorough and precise."
+  },
+  {
+    "id": 6,
+    "category": "verbal",
+    "difficulty": "medium",
+    "question_text": "Select the correct antonym for 'EPHEMERAL':",
+    "options": ["Transient", "Fleeting", "Perpetual", "Momentary"],
+    "correct_option": 2,
+    "explanation": "Ephemeral means lasting a very short time. The antonym is perpetual (lasting forever)."
+  }
+]

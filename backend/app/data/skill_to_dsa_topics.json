@@ -1,0 +1,16 @@
+{
+  "skill_mappings": {
+    "python": ["Arrays & Hashing", "Recursion", "Dynamic Programming"],
+    "javascript": ["Arrays & Strings", "Hash Tables", "Async Queue Processing"],
+    "typescript": ["Arrays & Strings", "Hash Tables"],
+    "react": ["State Trees", "Virtual DOM Diffing", "Hash Tables"],
+    "fastapi": ["Hash Tables", "Concurrency & Queueing", "REST Routing Tries"],
+    "sql": ["B-Trees & Indexing", "Sorting & Merging", "Graph Queries"],
+    "postgresql": ["B-Trees & Indexing", "Sorting & Merging"],
+    "docker": ["Queue Systems", "Graph Dependencies"],
+    "machine learning": ["Matrices & Linear Algebra", "Tree Algorithms", "Graph Optimization"],
+    "java": ["Object Graphs", "Binary Search Trees", "Priority Queues"],
+    "c++": ["Pointers & Linked Lists", "Memory Pointers", "Heaps"]
+  },
+  "dsa_topic_defaults": ["Arrays & Hashing", "Binary Search", "Two Pointers", "Trees & Graphs"]
+}
