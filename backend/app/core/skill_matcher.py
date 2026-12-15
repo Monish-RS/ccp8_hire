@@ -1,4 +1,5 @@
 import logging
+import re
 import numpy as np
 from typing import List, Dict, Any, Tuple
 from app.core.resume_parser import ALL_TAXONOMY_SKILLS
@@ -49,10 +50,12 @@ def calculate_match_score(candidate_skills: List[str], job_description: str) -> 
             "fallback_used": "none"
         }
 
-    # Extract required skills from Job Description using taxonomy matching
+    # Whole-token match so short skills (R, SQL, Go) are not found inside longer words.
     jd_skills = []
+    jd_text = job_description.lower()
     for skill in ALL_TAXONOMY_SKILLS:
-        if skill.lower() in job_description.lower():
+        pattern = r"(?<![a-z0-9])" + re.escape(skill.lower()) + r"(?![a-z0-9])"
+        if re.search(pattern, jd_text):
             jd_skills.append(skill)
 
     if not jd_skills:
